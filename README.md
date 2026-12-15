@@ -100,6 +100,7 @@ This list contains tools and resources on observability. Want to contribute? Cre
 5. **[Sysdig](https://github.com/draios/sysdig)** - A powerful system visibility and security tool.
 6. **[OpenNMS](https://github.com/OpenNMS/opennms)** - An enterprise-grade network management application platform.
 7. **[TICK Stack](https://github.com/influxdata)** - Includes Telegraf, InfluxDB, Chronograf, and Kapacitor.
+8. **[ZeroLog Monitoring Converter](https://github.com/ZerologCH/monitoring-converter)** - Browser-local config converter for Prometheus, Alertmanager, Zabbix, Nagios, Icinga, PRTG, Checkmk, and Grafana.
 
 
 ### Resources
