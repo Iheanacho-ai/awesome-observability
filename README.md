@@ -27,6 +27,7 @@ This list contains tools and resources on observability. Want to contribute? Cre
 4. **[Sensu](https://github.com/sensu/sensu-go)** - A flexible monitoring event pipeline.
 5. **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** - A fast, cost-effective, and scalable monitoring solution and time-series database.
 6. **[Icinga](https://github.com/Icinga/icinga2)** - An open-source monitoring system that checks the availability of your network resources.
+7. **[probectl](https://github.com/ctlplne/probectl)** - Self-hosted network monitoring that combines SNMP interface counters and traps with active service checks.
 
 
 ### Logging
