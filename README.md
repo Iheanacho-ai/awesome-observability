@@ -27,6 +27,7 @@ This list contains tools and resources on observability. Want to contribute? Cre
 4. **[Sensu](https://github.com/sensu/sensu-go)** - A flexible monitoring event pipeline.
 5. **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** - A fast, cost-effective, and scalable monitoring solution and time-series database.
 6. **[Icinga](https://github.com/Icinga/icinga2)** - An open-source monitoring system that checks the availability of your network resources.
+7. **[Mothlight](https://github.com/k1yr5/mothlight)** - A single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing.
 
 
 ### Logging
